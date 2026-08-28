@@ -1,4 +1,18 @@
-![Abstract goggles, striped ribbon, and geometric color forms](./assets/profile-banner.png)
+<div align="center">
+<pre>
+         .-"""-.                   .-"""-.
+       .'       '.               .'       '.
+      /           \_____________/           \
+     |                                       |
+      \       .-""""""""""""""-.            /
+       '.___.'    _        _    '.___.'
+            |    (o)      (o)    |
+      ------|         /\          |------
+             \       /__\        /
+              '._   .----.    _.'
+                 '-._______.-'
+</pre>
+</div>
 
 # Hey, I'm Ratty 👋
 
