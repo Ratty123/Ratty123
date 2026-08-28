@@ -1,14 +1,4 @@
-<div align="center">
-<pre>
- ____    _  _____ _____ __   __
-|  _ \  / \|_   _|_   _|\ \ / /
-| |_) |/ _ \ | |   | |   \ V /
-|  _ &lt;/ ___ \| |   | |    | |
-|_| \_/_/   \_\_|   |_|    |_|
-
-ratty@workshop:~$ build --useful --weird --polished
-</pre>
-</div>
+![Abstract goggles, striped ribbon, and geometric color forms](./assets/profile-banner.png)
 
 # Hey, I'm Ratty 👋
 
