@@ -61,9 +61,6 @@ Projects span Windows desktop applications, game and modding tools, engine integ
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=000000)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-5A67D8?style=flat-square)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-000000?style=flat-square&logo=openai&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ## Public projects
 
