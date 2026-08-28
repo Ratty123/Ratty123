@@ -65,7 +65,7 @@ Projects span Windows desktop applications, game and modding tools, engine integ
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## Featured projects
+## Public projects
 
 | Project | What it does |
 | :--- | :--- |
